@@ -1,5 +1,5 @@
 baseURL: https://my1.fr
-languageCode: en-us
+locale: en-us
 title: /home/emilien
 theme: PaperMod
 
@@ -129,7 +129,6 @@ menu:
       url: /about-me
       weight: 30
 # Read: https://github.com/adityatelange/hugo-PaperMod/wiki/FAQs#using-hugos-syntax-highlighter-chroma
-pygmentsUseClasses: true
 markup:
   highlight:
     noClasses: false
