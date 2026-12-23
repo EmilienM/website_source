@@ -1,5 +1,5 @@
 baseURL: https://my1.fr
-languageCode: en-us
+locale: en-us
 title: /home/emilien
 theme: PaperMod
 
